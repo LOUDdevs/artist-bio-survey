@@ -742,7 +742,7 @@
   // -------- Configuration --------
   // Default: post to the LOUDmusic artist-bio-survey Supabase Edge Function.
   // To override (testing), set window.__BIO_FORM_ENDPOINT__ before this script runs.
-  const DEFAULT_ENDPOINT = 'https://hupiguhcsmeucownlbre.supabase.co/functions/v1/artist-bio-survey';
+  const DEFAULT_ENDPOINT = 'https://loudmusic-functions-838120255603.us-central1.run.app/functions/v1/artist-bio-survey';
   const ENDPOINT = (window.__BIO_FORM_ENDPOINT__ || DEFAULT_ENDPOINT).replace(/\/+$/, '');
 
   // Supabase publishable key (sb_publishable_...). Safe to ship in client HTML —
