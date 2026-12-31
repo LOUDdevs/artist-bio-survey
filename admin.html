@@ -30,8 +30,8 @@
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script>
   (() => {
-    const URL='https://hupiguhcsmeucownlbre.supabase.co';
-    const KEY='sb_publishable_G7zOAJMBjLxij-FLTTlgtw_wnAkT0_F';
+    const URL='https://loudmusic-functions-838120255603.us-central1.run.app';
+    const KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlzcyI6InN1cGFiYXNlIiwiaWF0IjoxNzk1OTAxNDE1LCJleHAiOjE5NTM1ODE0MTV9.rPVvrIUbC9DOTki9CPWG_dTq4qFU2FO3zdGGoHuvybY';
     const sb=window.supabase.createClient(URL,KEY);
     const $=id=>document.getElementById(id); let records=[], selected=null;
     const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
